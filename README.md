@@ -67,7 +67,7 @@ This is a satirical fan project. None of the included locations, businesses, or 
 
 This policy covers Derry Simulator, a free browser game made by one person (GS45634592349, "I" below).
 
-**In short:** there are no accounts, ads, analytics or cookies in the game. Your progress is saved on your own device and I never see it. Co-op is optional, and it uses a few outside services that can see your IP address.
+**In short:** there are no accounts, ads or cookies in the game. Your progress is saved on your own device and I never see it. A simple counter tells me how many people visit and start a game, without identifying anyone. Co-op is optional, and it uses a few outside services that can see your IP address.
 
 ### What is saved on your device
 The game saves these in your browser's storage. They are not sent to me.
@@ -88,6 +88,16 @@ To delete all of this, clear the site data for the game in your browser settings
 
 ### Hosting
 The game is at derrysimulator.app, which is hosted on GitHub Pages. GitHub logs visitors' IP addresses for security, whether or not they have a GitHub account. I cannot see those logs. See the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
+### Visitor counter
+The game uses [GoatCounter](https://www.goatcounter.com) to count visits, so I can see how many people are playing. It sends a count when you open the game, and when you start a solo game, host a co-op game or join one. It does not use cookies or save anything on your device.
+
+- **What is sent:** which of those four things happened, your screen size and, when you open the game, the page that linked you here if your browser shares it. As with any web request, GoatCounter also receives your IP address, browser type and language.
+- **What I can see:** totals by day and hour, with country, language, browser, system, screen size and linking site. I cannot see your IP address or tell who you are.
+- **What GoatCounter does with your IP address:** it uses it to work out your country and to avoid counting you twice, for up to 8 hours. It does not store it.
+- **What is never sent:** your player name, room code, scores or anything you do in a game.
+
+Its servers are in Finland and Germany. See the [GoatCounter privacy policy](https://www.goatcounter.com/help/privacy). If you would rather not be counted, a content blocker that blocks `goatcounter.com` stops it, and the game works the same.
 
 ### Solo Play
 Solo Play does not contact any of the co-op services below.
@@ -114,7 +124,7 @@ The game links to GitHub and Ko-fi. Nothing is sent to them until you open a lin
 The game does not ask for anyone's age or real name. Children should check with a parent or guardian before playing co-op, because of the IP address point above.
 
 ### What I hold
-If you have only played the game, I hold no personal data about you. The only details I could have are ones from a Ko-fi payment or a message you chose to send, and I only use them for that. Emails to contact@derrysimulator.app are forwarded by name.com to my Gmail inbox, so both services handle them. The [Information Commissioner's Office](https://ico.org.uk/) explains your data protection rights in the UK.
+If you have only played the game, I hold nothing that identifies you, only the visitor totals described above. The only details I could have are ones from a Ko-fi payment or a message you chose to send, and I only use them for that. Emails to contact@derrysimulator.app are forwarded by name.com to my Gmail inbox, so both services handle them. The [Information Commissioner's Office](https://ico.org.uk/) explains your data protection rights in the UK.
 
 ### Changes
 If the game changes how it handles data, I will update this policy and the date at the top.
