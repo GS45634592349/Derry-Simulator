@@ -5,7 +5,7 @@
 A satirical 2.5D isometric browser game set in Derry/Londonderry, Northern Ireland. Stack 20 pallets to build a bonfire — solo or in up to 8-player co-op.
 
 ## Play here
-**derrysimulator.app**
+**https://derrysimulator.app**
 
 Free, with no account needed. It runs in the browser on phones, tablets and computers.
 
