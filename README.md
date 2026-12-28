@@ -14,7 +14,7 @@ Free, with no account needed. It runs in the browser on phones, tablets and comp
 - A home of your own that is kept between games. Which one depends on where your character is from. Do it up, stash cash and gear in it, and leave a stolen car outside
 - 50 achievements to keep, eight of which unlock something new to wear
 - Every game ends with a front page of The Pothole Gazette about what you did, which you can save or share
-- Pubs, shops, a hospital, a data centre and Foyle Meats, where you get £1 for every press of the button. You can eat the meat too, but you will wake up in Altnagelvin
+- Pubs, shops, a hospital, a data centre and Maydown Meats, where you get £1 for every press of the button. You can eat the meat too, but you will wake up in Altnagelvin
 - Keyboard and mouse or touch controls
 - Can be installed as an app, with its own icon
 - Solo Play works with no internet once the game has been opened online
