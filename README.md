@@ -1,6 +1,6 @@
 # Derry Simulator
 
-<img width="1917" height="1197" alt="screenshot 1" src="https://github.com/user-attachments/assets/9879e4ea-2163-48af-8377-b49d78f6d10f" />
+![Derry Simulator](preview.jpg)
 
 A satirical 2.5D isometric browser game set in Derry/Londonderry, Northern Ireland. Stack 20 pallets to build a bonfire — solo or in up to 8-player co-op.
 
@@ -57,7 +57,7 @@ If one of you is on a Windows PC, Windows may be hiding it from other devices. O
 If that does not help, turn off any VPN, or put one device on mobile data.
 
 ## Found a bug?
-Pause the game, tap **Bug report**, and paste the copied text into an [issue](https://github.com/GS45634592349/Derry-Simulator-Game/issues) with a line about what happened. Issues are public, so read it over first.
+Pause the game, tap **Bug report**, and paste the copied text into an [issue](https://github.com/GS45634592349/Derry-Simulator/issues) with a line about what happened. Issues are public, so read it over first.
 
 ## Disclaimer
 This is a satirical fan project. None of the included locations, businesses, or organisations are affiliated with, endorse, or sponsor this game. This game does not endorse violence or sectarianism.
